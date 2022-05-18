@@ -1,4 +1,3 @@
-# Welcome to the Learning-React wiki!
 # Javascript
 ## 목차
 회차 | 주제 | 진행자
