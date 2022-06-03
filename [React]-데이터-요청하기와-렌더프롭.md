@@ -32,7 +32,7 @@ async - await를 이용한 방법
 
 ![error01](https://user-images.githubusercontent.com/46833758/171788726-ff1637ee-72db-4e1b-9e90-b26725314282.png)
 
-- 왜 안됨?
+- 왜 안됨? [issue#10](https://github.com/Learning-React-42study/Learning-React/issues/10#issue-1259421244)
 
 ### 8.1.1 request로 데이터 보내기
 
@@ -80,7 +80,7 @@ fetch("/create/user", {
 
 ### +) OAuth?
 
-나중에 정리해야지,,
+나중에 정리하기 [issue#11](https://github.com/Learning-React-42study/Learning-React/issues/11#issue-1259422507)
 
 ### 8.1.4 데이터를 로컬 스토리지에 저장하기
 
