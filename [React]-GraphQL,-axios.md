@@ -101,3 +101,4 @@ query findRepos($login: String!) {
 * https://www.youtube.com/watch?v=oLQeFkhRqzU
 * [https://inpa.tistory.com/entry/AXIOS-📚-설치-사용#axios-vs-fetch](https://inpa.tistory.com/entry/AXIOS-%F0%9F%93%9A-%EC%84%A4%EC%B9%98-%EC%82%AC%EC%9A%A9#axios-vs-fetch) [👨‍💻 Dev Scroll:티스토리]
 * https://axios-http.com/kr/docs/interceptors
+* https://www.npmjs.com/package/graphql-request#usage
