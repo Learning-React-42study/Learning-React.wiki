@@ -72,7 +72,7 @@ eslint --init
 
 - Plugin을 추가 할 때 prefix인 `eslint-plugin-` 부분은 생략 가능
 
-[[plugin and extends 참고자료](https://code-logs.github.io/eslint---plugin-and-extends)](https://code-logs.github.io/eslint---plugin-and-extends)
+[plugin and extends 참고자료](https://code-logs.github.io/eslint---plugin-and-extends)
 
 # 리액트 타입 검사
 
